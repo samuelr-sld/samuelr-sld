@@ -4,7 +4,7 @@
 
 National University Fairview - Computer Engineering
 
-I am a software and AI engineer. I build full-stack web applications, backend services, and AI features ranging from computer vision to LLM integrations.
+I am a AI-Native Software Engineer. I build full-stack web applications, backend services, and AI features ranging from computer vision to LLM integrations.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/samuel-rick-salud-588638309) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:samuelr.salud@gmail.com)
 
